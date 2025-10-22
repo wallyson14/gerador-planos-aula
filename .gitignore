@@ -1,0 +1,77 @@
+
+# Variáveis de ambiente 
+.env
+.env.local
+.env.development
+.env.production
+
+# Credenciais e chaves
+config/credentials.js
+config/keys.json
+*credentials*
+*secrets*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependências
+node_modules/
+bower_components/
+vendor/
+
+# Sistema operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# Build e distribuição
+dist/
+build/
+*.min.js
+*.min.css
+
+# Temporários
+tmp/
+temp/
+*.tmp
+*.bak
+*.cache
+
+# Testes
+coverage/
+.nyc_output/
+test-results/
+
+# Backup de banco de dados
+*.sql.backup
+database/backups/
+
+# Arquivos específicos do projeto
+/screenshots/
+/exports/
+/uploads/
+
+# Cache do navegador
+.cache/
+*.local

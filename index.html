@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gerador de Planos de Aula com IA</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container" role="application">
+    <!-- Sidebar / Form -->
+    <aside class="sidebar" aria-labelledby="brand-title">
+      <div class="brand" role="banner">
+        <div class="logo" aria-hidden="true">IA</div>
+        <div class="brand-title">
+          <h1 id="brand-title">Gerador de Planos de Aula</h1>
+          <p>Alinhado à BNCC • Gerador rápido</p>
+        </div>
+      </div>
+
+      <form id="lessonForm" novalidate>
+        <fieldset class="form-group" aria-label="Identificação da aula">
+          <label for="tema">Tema da Aula *</label>
+          <input type="text" id="tema" name="tema" required placeholder="Ex: Fotossíntese, Frações, Revolução Francesa...">
+        </fieldset>
+
+        <fieldset class="form-group">
+          <label for="disciplina">Disciplina *</label>
+          <select id="disciplina" name="disciplina" required>
+            <option value="">Selecione...</option>
+            <option>Matemática</option>
+            <option>Português</option>
+            <option>Ciências</option>
+            <option>História</option>
+            <option>Geografia</option>
+            <option>Inglês</option>
+            <option>Artes</option>
+            <option>Educação Física</option>
+          </select>
+        </fieldset>
+
+        <fieldset class="form-group">
+          <label for="anoEscolar">Ano Escolar *</label>
+          <select id="anoEscolar" name="anoEscolar" required>
+            <option value="">Selecione...</option>
+            <option>1º ano</option><option>2º ano</option><option>3º ano</option>
+            <option>4º ano</option><option>5º ano</option><option>6º ano</option>
+            <option>7º ano</option><option>8º ano</option><option>9º ano</option>
+          </select>
+        </fieldset>
+
+        <fieldset class="form-group">
+          <label for="duracao">Duração da Aula (minutos) *</label>
+          <input type="number" id="duracao" name="duracao" required min="30" max="180" value="50" placeholder="Ex: 50">
+        </fieldset>
+
+        <fieldset class="form-group">
+          <label for="complexidade">Nível de Complexidade</label>
+          <select id="complexidade" name="complexidade">
+            <option value="básico">Básico</option>
+            <option value="intermediário" selected>Intermediário</option>
+            <option value="avançado">Avançado</option>
+          </select>
+        </fieldset>
+
+        <fieldset class="form-group" aria-label="Recursos disponíveis">
+          <label>Recursos Disponíveis</label>
+          <div class="checkbox-group" role="group" aria-label="recursos">
+            <div class="checkbox-item">
+              <input type="checkbox" id="rec1" value="Computador/Tablet"><label for="rec1">Computador/Tablet</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="rec2" value="Projetor"><label for="rec2">Projetor</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="rec3" value="Material impresso"><label for="rec3">Material impresso</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="rec4" value="Material manipulável"><label for="rec4">Material manipulável</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="rec5" value="Quadro branco"><label for="rec5">Quadro branco</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="rec6" value="Internet"><label for="rec6">Internet</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="actions" aria-hidden="false">
+          <button type="submit" class="btn" id="generateBtn">🚀 Gerar Plano de Aula</button>
+          <button type="button" class="btn-secondary" id="resetBtn">Limpar</button>
+        </div>
+      </form>
+
+    </aside>
+
+    <!-- Main panel: loading + result -->
+    <main class="content panel" role="main" aria-live="polite">
+      <div class="meta">
+        <h2>Resultado</h2>
+        <p id="meta-info">Preencha o formulário à esquerda e gere um plano.</p>
+      </div>
+
+      <div id="loading" class="loading" aria-hidden="true">
+        <div class="spinner" role="status" aria-label="Carregando"></div>
+        <p>Gerando seu plano de aula personalizado... ✨</p>
+        <p style="color:var(--muted);margin-top:8px;font-size:0.92rem">Isso pode levar alguns segundos</p>
+      </div>
+
+      <article id="result" class="result" aria-live="polite" tabindex="0">
+        <!-- Conteúdo do plano será inserido aqui -->
+      </article>
+    </main>
+  </div>
+    <script src="script.js"></script>
+</body>
+</html>
