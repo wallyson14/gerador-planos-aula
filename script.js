@@ -1,8 +1,9 @@
 
-    // CONFIGURAÇÃO - Substitua com suas chaves reais
-    const GEMINI_API_KEY = 'SUA_CHAVE_GEMINI_AQUI';
-    const SUPABASE_URL = 'SUA_URL_SUPABASE_AQUI';
-    const SUPABASE_ANON_KEY = 'SUA_CHAVE_ANON_SUPABASE_AQUI';
+   // CONFIGURAÇÃO - Substitua com suas chaves reais
+    const GEMINI_API_KEY = 'AIzaSyBq_KP0NqKRTYRNHDG8szJ8dhRr9hkykEo';
+    const SUPABASE_URL = 'https://bvvztcagmjjffswgcxdv.supabase.co';
+    const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJ2dnp0Y2FnbWpqZmZzd2djeGR2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjExMTA3MzAsImV4cCI6MjA3NjY4NjczMH0.Perv-PJCoYIRO_PlJYcOae482OFdQVFKCBwZ-JKM-pE';
+
 
     // Elementos (mesmos IDs originais, nada alterado funcionalmente)
     const form = document.getElementById('lessonForm');
